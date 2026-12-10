@@ -1,0 +1,17 @@
+{
+  "name": "media.anjin/anjin-media-mcp",
+  "title": "Anjin Media Video Editing MCP Server",
+  "description": "Official video editing MCP server for AI agents. Turn long-form interviews, podcasts, and webinars into source-linked cut plans and rendered multi-format video edits.",
+  "version": "1.0.0",
+  "websiteUrl": "https://anjin.media/mcp",
+  "repository": {
+    "url": "https://github.com/YOUR_ORG/anjin-media-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://anjin-media-api.fly.dev/mcp"
+    }
+  ]
+}
